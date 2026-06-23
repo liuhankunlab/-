@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# 环境变量
+.env
+.env.*
+
+# 日志
+*.log
+
+# 音频
+奶奶棉袄/demo-server/data/audio/
+奶奶棉袄/demo-server/data/uploads/
+
+# 模型
+奶奶棉袄/demo-server/models/
+
+# ngrok
+奶奶棉袄/demo-server/ngrok.exe
+奶奶棉袄/demo-server/ngrok.zip
+
+.claude/
+奶奶棉袄/demo-server/data/
